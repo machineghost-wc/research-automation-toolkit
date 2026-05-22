@@ -1,0 +1,48 @@
+# generated data and outputs
+data/
+raw_data/
+datasets/
+class_output/
+outputs/
+runs/
+results/
+checkpoints/
+weights/
+
+# keep empty output folders if needed
+**/outputs/*
+!**/outputs/.gitkeep
+
+# model / binary artifacts
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pkl
+*.npy
+*.npz
+
+# compressed files
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# system
+.DS_Store
+Thumbs.db
+# Ignore generated outputs
+outputs/organized_data/
+
+# Ignore local example raw data
+examples/raw_class_data/
+
+# Keep placeholder files
+!outputs/.gitkeep
+!examples/.gitkeep

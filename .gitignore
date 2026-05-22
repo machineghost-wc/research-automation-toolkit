@@ -1,5 +1,8 @@
 **/outputs/*
 !**/outputs/.gitkeep
+paper_md_to_word/outputs/**/*.docx
+paper_md_to_word/outputs/**/*_cleaned.md
+paper_md_to_word/outputs/**/conversion_report.md
 __pycache__/
 *.py[cod]
 **/examples/*
